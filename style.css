@@ -116,8 +116,8 @@ img {
 }
 
 .main__flag-image {
-  width: 135px;
-  height: 90px;
+  width: 125px;
+  height: 85px;
 }
 
 .main__flag-image img {
@@ -228,3 +228,4 @@ footer {
     grid-template-columns: repeat(4, 1fr);
   }
 }
+
